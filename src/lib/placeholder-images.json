@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "profile",
+      "description": "Professional profile picture of Pudipeddi Karthikeya",
+      "imageUrl": "https://picsum.photos/seed/karthik/600/600",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "project-yolo",
+      "description": "YOLO Image Classification visualization",
+      "imageUrl": "https://picsum.photos/seed/yolo/800/600",
+      "imageHint": "object detection"
+    },
+    {
+      "id": "project-traffic",
+      "description": "AI Traffic Prediction System dashboard",
+      "imageUrl": "https://picsum.photos/seed/traffic/800/600",
+      "imageHint": "smart city"
+    },
+    {
+      "id": "project-student",
+      "description": "Student Performance Dashboard charts",
+      "imageUrl": "https://picsum.photos/seed/student/800/600",
+      "imageHint": "data analysis"
+    }
+  ]
 }
